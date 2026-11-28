@@ -16,3 +16,7 @@ Screens: Inbox, order review (auto-added / did-you-mean / blanks), receipt and P
 Docs: [architecture](docs/architecture.md) · [API](docs/api.md) · [data model](docs/data-model.md) · [setup & run](docs/setup-run.md) · [WhatsApp go-live](docs/whatsapp-go-live.md) · [costs](docs/costs.md) · [roadmap](docs/roadmap.md)
 
 Not for commercial use yet: the MMS Krio speech model is licensed CC-BY-NC. See the roadmap.
+
+## License
+
+Copyright (c) 2026 Osman Jalloh / LAVAALL. All rights reserved.
